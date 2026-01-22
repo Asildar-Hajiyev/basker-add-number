@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="revan.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <menu>
+          <div class="header_left">
+            <div class="header_bars">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <img class="header_img" src="img/imgi_3_logo.svg" alt="" />
+          </div>
+          <div class="header_main"></div>
+          <div class="header_right">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span class="cart_shopp"
+              ><i class="fa-solid fa-cart-shopping"></i> <span id="sebet">0</span
+            ></span>
+          </div>
+        </menu>
+      </nav>
+    </header>
+
+
+   <!-- <h1>Sebet</h1>
+    <button onclick="addtoCard()">Mehsul elave et</button> -->
+    <p>Səbətdəki məhsullar sayı: <span id="cartCount">0</span></p>
+
+    <!-- <div>Sebet - <span id="sebet"></span></div> -->
+    <ul id="cartList"></ul>
+
+
+
+
+
+
+
+
+
+    <main>
+      <section id="card">
+        <div class="card-list">
+          <a onchange="addtoCard()" href="#" class="card-item">
+            <img src="img/imgi_161_How-to-become-a-Backend-Developer.jpg" alt="Card Image" />
+            <span class="developer">Developer</span>
+            <button onclick="addtoCard()">Sebete elave et</button>
+            <h3>A "developer" codes software and websites.</h3>
+            <div class="arrow">
+              <i class="fas fa-arrow-right card-icon"></i>
+            </div>
+          </a>
+          <a onchange="addtoCard()" href="#" class="card-item">
+            <img src="img/imgi_179_GettyImages-1363841531_Java_vs_C____3_.jpg" alt="Card Image" />
+            <span class="designer">Designer</span>
+            <button onclick="addtoCard()">Sebete elave et</button>
+            <h3>A "designer" is a design expert.</h3>
+            <div class="arrow">
+              <i class="fas fa-arrow-right card-icon"></i>
+            </div>
+          </a>
+          <a  href="#" class="card-item">
+            <img src="img/imgi_192_Become-a-full-stack-web-developer_Blog-scaled.jpeg" alt="Card Image" />
+            <span  class="editor">Editor</span>
+            <button onclick="addtoCard()">Sebete elave et</button>
+            <h3>An "editor" ensures content quality and accuracy.</h3>
+            <div class="arrow">
+              <i class="fas fa-arrow-right card-icon"></i>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+ 
+
+    <script>
+      let cartCount = 0;
+      const maxItems = 15;
+
+      function addtoCard() {
+        if (cartCount < maxItems) {
+          cartCount++;
+          html = "";
+          for (let i = 1; i <= cartCount; i++) {
+            // html += "<li>Mehsul " + i + "</li>";
+          }
+          document.getElementById("cartList").innerHTML = html;
+          document.getElementById("cartCount").innerHTML = cartCount;
+          if (cartCount == maxItems) {
+            document.getElementById("sebet").innerHTML =
+              `<span id="sebet2">Siz limiti kecmisiniz</span>`;
+          } else {
+            document.getElementById("sebet").innerHTML = cartCount;
+          }
+        } else {
+        //   alert("siz  limiti kecmisiniz");
+        console.log("siz limiti kecdiz");
+        
+        }
+      }
+    </script>
+  </body>
+</html>
